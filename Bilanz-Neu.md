@@ -3,7 +3,8 @@ Die Bilanz ist in mehrere Teile untergliedert. Truppen und Goldbesitz befinden s
 # Beschreibung des Fensters „Schatzkammer“
 Am unteren Rand des Fensters befinden sich zwei **Tabs**, mit denen der Benutzer zwischen verschiedenen Ansichten wechseln kann:
 - **Historische Bilanzen**: Zeigt das Diagramm mit den finanziellen Entwicklungen über die Monate hinweg.
-- **Schenkungen**: Vermutlich eine separate Ansicht für detaillierte Informationen über erhaltene oder gegebene Schenkungen.
+- **Schenkungen**: Eine separate Ansicht für detaillierte Informationen über erhaltene oder gegebene Schenkungen.
+- **Erwartete Einnahmen**: Der Tab zeigt eine Liste von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS). 
 
 ![image](https://github.com/user-attachments/assets/0318e487-f814-4610-8306-ee6c8dc9be28)
 ## 1. **Historische Bilanzen**
@@ -43,13 +44,11 @@ Die Tabelle ist in mehrere Spalten unterteilt, die folgende Informationen anzeig
 ***
 
 ## 3. TODO **Erwartete Einnahmen**
+Der Tab zeigt ein Grid von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS) fürü alle Reiche. 
+In den Spalten befinden sich die die Anzahl der Geländetypen und Gebäude, die Einnahmen erbringen
+Die erste Spalte ist die automatisch berechnete Gesamteinnahmen
 
-Der Tab zeigt eine Liste von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS). Die Informationen sind in drei Spalten organisiert:
-- **Geländetyp**: Der Name des Geländes und die Einnahmen pro Einheit (z. B. „Tiefland (1000 GS)“).
-- **Einheitenanzahl**: Eine Eingabespalte, in der der Benutzer die Anzahl der besetzten Geländeeinheiten eingeben kann.
-- **Einnahmen**: Automatisch berechnete Gesamteinnahmen basierend auf der Anzahl der Einheiten und dem Basiswert des Geländetyps.
-
-#### Aufgelistete Geländetypen:
+#### Geländetypen:
 1. Tiefland (1000 GS)
 2. Tieflandwald (800 GS)
 3. Tieflandwüste (300 GS)
@@ -62,5 +61,3 @@ Der Tab zeigt eine Liste von Geländetypen und deren jeweilige Einnahmen in Gold
 10. Festungen (3000 GS)
 11. Hauptstadt (5000 GS)
 12. FSHpst (6000 GS)
-
-Am unteren Ende dieses Bereichs befindet sich ein Feld für die **Gesamteinnahmen**, in dem die Summe aller Geländeeinnahmen angezeigt wird. 
