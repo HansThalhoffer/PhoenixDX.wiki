@@ -26,7 +26,7 @@ Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, we
      * Hiermit werden im Spiel vom Server über einfaches Dateikopieren, die Zugdaten ausgetauscht mit der Spielleitung
      * Standardmäßig aktiviert. Um Kopierskripte nicht zu verwenden, , entfernen Sie das Häkchen.
 
-# 3. Nutzung der Funktionen
+# 3. Nutzung weiterer Funktionen
 ## **Infos anzeigen:**
    * Klicken Sie auf den „Infos“-Button neben dem „Zugmonat“-Dropdown-Menü, um zusätzliche Informationen abzurufen.
 ## **Korrigierte SZ einlesen:**
