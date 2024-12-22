@@ -24,7 +24,7 @@ Die Anmeldemaske „Start“ wird gezeigt, wenn die Karte geladen wurde und die 
    * **Use Copy Scripts:**
      * In alter Anwendung- entfällt hier - Eine Verbindung zum Spielserver wird vorausgesetzt, ansonsten USB
 
-# 3. Nutzung der Funktionen
+# 3. Nutzung weiterer Funktionen
 ## **Infos anzeigen:**
    * In alter Anwendung- entfällt hier.
 ## **Korrigierte SZ einlesen:**
