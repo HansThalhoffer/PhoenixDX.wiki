@@ -23,7 +23,8 @@ Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, we
    * **Erweiterte Grafik:**
      * Standardmäßig aktiviert. Um die erweiterte Grafik zu deaktivieren, entfernen Sie das Häkchen.
    * **Use Copy Scripts:**
-     * Standardmäßig deaktiviert. Um Kopierskripte zu verwenden, setzen Sie ein Häkchen.
+     * Hiermit werden im Spiel vom Server über einfaches Dateikopieren, die Zugdaten ausgetauscht mit der Spielleitung
+     * Standardmäßig aktiviert. Um Kopierskripte nicht zu verwenden, , entfernen Sie das Häkchen.
 
 # 3. Nutzung der Funktionen
 ## **Infos anzeigen:**
