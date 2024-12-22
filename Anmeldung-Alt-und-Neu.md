@@ -15,66 +15,66 @@ Die Anmeldemaske besteht aus folgenden Hauptbereichen:
 
 ### Elemente der Benutzeroberfläche
 
-=### Titel und Symbol=
+#### Titel und Symbol=
 * '''Titel:''' Der Titel „Start“ befindet sich im oberen Bereich des Fensterrahmens und gibt den Namen der Anwendung an.
 * '''Symbol:''' Ein kleines Symbol links neben dem Titel dient zur visuellen Identifikation der Anwendung.
 
-=### Informations- und Eingabetextfeld=
+#### Informations- und Eingabetextfeld=
 * '''Textfeld:''' Ein großes, leeres Textfeld befindet sich oben im Hauptbereich der Maske. Es dient zur Anzeige von Informationen oder zur Eingabe von Daten durch den Benutzer.
 
-=### Dropdown-Menüs=
+#### Dropdown-Menüs=
 Die Anmeldemaske enthält zwei Dropdown-Menüs, die verschiedene Optionen zur Auswahl bieten.
 
-==### Reich auswählen==
+#### Reich auswählen
 * '''Label:''' Reich
 * '''Auswahl:''' Derzeit ist „Theostelos“ voreingestellt.
 * '''Funktion:''' Wählen Sie das gewünschte Reich aus, um die entsprechenden Einstellungen zu laden.
 
-==### Zugmonat auswählen==
+#### Zugmonat auswählen
 * '''Label:''' Zugmonat
 * '''Auswahl:''' Derzeit ist „170“ voreingestellt.
 * '''Funktion:''' Wählen Sie den Zugmonat, um spezifische Daten oder Konfigurationen für diesen Monat zu laden.
 
-=### Passwortfeld und Farbauswahl=
+#### Passwortfeld und Farbauswahl=
 * '''Passwortfeld:'''
   * '''Label:''' Pass
   * '''Typ:''' Passwortfeld zur Eingabe des Benutzerpassworts.
 * '''Farbauswahl:'''
   * '''Funktion:''' Ein zusätzliches Feld neben dem Passwortfeld ermöglicht die Auswahl einer Farbe (standardmäßig Rot). Diese Farbe kann zur Anpassung der Benutzeroberfläche oder zur Kennzeichnung von Elementen verwendet werden.
 
-=### Checkboxen=
+#### Checkboxen=
 Es gibt zwei Checkboxen, die zusätzliche Optionen bereitstellen.
 
-==### Erweiterte Grafik==
+#### Erweiterte Grafik
 * '''Label:''' Erweiterte Grafik
 * '''Status:''' Standardmäßig aktiviert (mit Häkchen markiert).
 * '''Funktion:''' Aktivieren oder deaktivieren Sie die erweiterte Grafikfunktion, um zusätzliche visuelle Elemente in der Anwendung zu nutzen.
 
-==### Use Copy Scripts==
+#### Use Copy Scripts
 * '''Label:''' Use Copy Scripts
 * '''Status:''' Standardmäßig deaktiviert (ohne Häkchen).
 * '''Funktion:''' Legen Sie fest, ob Kopierskripte in der Anwendung verwendet werden sollen.
 
-=### Buttons=
+#### Buttons=
 Die Anmeldemaske enthält mehrere Buttons, die verschiedene Funktionen auslösen.
 
-==### Infos-Button==
+#### Infos-Button
 * '''Position:''' Rechts neben dem „Zugmonat“-Dropdown-Menü.
 * '''Funktion:''' Klicken Sie auf den „Infos“-Button, um zusätzliche Informationen zur aktuellen Auswahl oder zum System abzurufen.
 
-==### Start-Button==
+#### Start-Button
 * '''Position:''' In der Mitte der Maske.
 * '''Funktion:''' Klicken Sie auf den „Start“-Button, um den Anmeldevorgang abzuschließen und sich im System zu authentifizieren.
 
-==### Korrigierten SZ einlesen==
+#### Korrigierten SZ einlesen
 * '''Position:''' Weiter unten in der Maske.
 * '''Funktion:''' Klicken Sie auf den „Korrigierten SZ einlesen“-Button, um korrigierte SZ-Daten in das System zu importieren.
 
-==### ZUG Rücklesen==
+#### ZUG Rücklesen
 * '''Position:''' Unterhalb des Buttons „Korrigierten SZ einlesen“.
 * '''Funktion:''' Klicken Sie auf den „ZUG Rücklesen“-Button, um ZUG-Daten aus dem System zurückzulesen oder zu exportieren.
 
-== Schritt-für-Schritt-Anleitung ==
+ Schritt-für-Schritt-Anleitung 
 
 ### 1. Anmeldung
 # '''Öffnen der Anwendung:'''
@@ -108,7 +108,7 @@ Die Anmeldemaske enthält mehrere Buttons, die verschiedene Funktionen auslösen
 # '''ZUG Rücklesen:'''
    * Klicken Sie auf den „ZUG Rücklesen“-Button, um ZUG-Daten aus dem System zu exportieren oder anzuzeigen.
 
-== Fehlerbehebung ==
+ Fehlerbehebung 
 
 ### Falsche Anmeldeinformationen
 * '''Problem:''' Fehlermeldung bei der Anmeldung.
