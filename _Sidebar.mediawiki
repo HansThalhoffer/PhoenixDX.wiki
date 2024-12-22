@@ -4,3 +4,4 @@
 *[[Bilanz-Alt]]
 # Neuanwendung
 *[[Anmeldung-Neu]]
+*[[Bilanz-Neu]]
