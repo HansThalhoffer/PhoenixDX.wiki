@@ -44,9 +44,9 @@ Die Tabelle ist in mehrere Spalten unterteilt, die folgende Informationen anzeig
 ***
 
 ## 3. TODO **Erwartete Einnahmen**
-Der Tab zeigt ein Grid von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS) fürü alle Reiche. 
+Der Tab zeigt ein Grid von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS) für jedes Reich (pro Reihe). 
 In den Spalten befinden sich die die Anzahl der Geländetypen und Gebäude, die Einnahmen erbringen
-Die erste Spalte ist die automatisch berechnete Gesamteinnahmen
+Die erste Spalte ist die automatisch berechnete Gesamteinnahmen.
 
 #### Geländetypen:
 1. Tiefland (1000 GS)
