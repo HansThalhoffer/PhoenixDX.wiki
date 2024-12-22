@@ -1,5 +1,6 @@
 # Altanwendung
-*[[Anmeldung-Alt|Anmeldung-Alt]]
-*[[Truppenauswahl-Alt|Truppenauswahl-Alt]]
+*[[Anmeldung-Alt]]
+*[[Truppenauswahl-Alt]]
+*[[Bilanz-Alt]]
 # Neuanwendung
-*[[Anmeldung-Neu|Anmeldung-Neu]]
+*[[Anmeldung-Neu]]
