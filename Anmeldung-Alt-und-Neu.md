@@ -1,8 +1,6 @@
-
 # Anmeldung Alt
 
 ![image](https://github.com/user-attachments/assets/ab50554e-ab6a-471f-92c2-e979fc6b241e)
-# Benutzerhandbuch für die Anmeldemaske „Start"
 
 ## Anmeldung und Benutzeroberfläche
 Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, wenn sie die Anwendung öffnen. Sie bietet verschiedene Eingabefelder, Auswahlmöglichkeiten und Funktionen, um den Zugriff auf die Anwendung zu ermöglichen und spezifische Einstellungen vorzunehmen.
