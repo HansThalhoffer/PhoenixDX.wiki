@@ -2,7 +2,7 @@ Die Truppen werden in einem Auswahlfenster gewählt, das immer Topmost über all
 
 Das Fenster zeigt eine Tabelle mit dem Titel **„Heeresstärken“**, die in mehrere **Tabulatoren** unterteilt ist. Diese Tabulatoren erlauben es dem Benutzer, verschiedene Kategorien von Einheiten oder Objekten auszuwählen. Die Daten sind in einer tabellarischen Struktur organisiert, mit spezifischen Spalten für detaillierte Informationen.
 
-![image](https://github.com/user-attachments/assets/9c6688e0-0016-47d9-80a8-c703033aa53d)
+![image](https://github.com/user-attachments/assets/f7c13a9f-07b4-441b-b1ba-726f4cafba75)
 
 ## Tabulatoren
 Am oberen Rand des Fensters befinden sich mehrere **Tabulatoren**, die verschiedene Kategorien repräsentieren:
