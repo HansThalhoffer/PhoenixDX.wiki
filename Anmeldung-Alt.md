@@ -8,17 +8,17 @@ Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, we
 ## **Eingabe des Passworts:**
    * Geben Sie Ihr Passwort in das Feld mit der Bezeichnung „Pass“ ein.
    * **Optional:** Wählen Sie eine Farbe aus dem Farbauswahlfeld neben dem Passwortfeld, falls eine Anpassung der Benutzeroberfläche gewünscht ist.
-## **Klicken auf den Start-Button:**
-   * Nachdem Sie das Passwort eingegeben haben, klicken Sie auf den „Start“-Button in der Mitte der Maske.
-   * Das System überprüft Ihre Anmeldeinformationen und leitet Sie bei erfolgreicher Authentifizierung zur Hauptanwendung weiter.
-
-# 2. Auswahl der Optionen
 ## **Reich auswählen:**
    * Klicken Sie auf das Dropdown-Menü mit der Bezeichnung „Reich“.
    * Wählen Sie „Theostelos“ oder eine andere verfügbare Option aus der Liste aus.
 ## **Zugmonat auswählen:**
    * Klicken Sie auf das Dropdown-Menü mit der Bezeichnung „Zugmonat“.
    * Wählen Sie den gewünschten Zugmonat (z.B. „170“) aus der Liste aus.
+## **Klicken auf den Start-Button:**
+   * Nachdem Sie Reich, Zug und Passwort eingegeben haben, klicken Sie auf den „Start“-Button in der Mitte der Maske.
+   * Das System überprüft Ihre Anmeldeinformationen und leitet Sie bei erfolgreicher Authentifizierung zur Hauptanwendung weiter.
+
+# 2. Auswahl der Optionen
 ## **Checkboxen anpassen:**
    * **Erweiterte Grafik:**
      * Standardmäßig aktiviert. Um die erweiterte Grafik zu deaktivieren, entfernen Sie das Häkchen.
