@@ -10,7 +10,7 @@ Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, we
 ### Fensterübersicht 
 Die Anmeldemaske besteht aus folgenden Hauptbereichen:
 
-* '''Fensterrahmen:''' Enthält den Titel „Start“ und ein kleines Symbol links oben.
+* '''******Fensterrahmen******:''' Enthält den Titel „Start“ und ein kleines Symbol links oben.
 * '''Hauptbereich:''' Beinhaltet ein großes Textfeld, Dropdown-Menüs, Passwortfeld, Checkboxen und mehrere Buttons zur Interaktion.
 
 ### Elemente der Benutzeroberfläche
