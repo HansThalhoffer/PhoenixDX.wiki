@@ -6,6 +6,8 @@ PhoenixDX Projektstruktur
 
 Die **PhoenixDX**-Lösung ist ein umfassendes Softwareprojekt für das Spiel Phoenix auf der Welt https://www.erkenfara.com/ mit mehreren Unterprojekten, die modular entwickelt wurden, um eine klare Trennung der Verantwortlichkeiten zu ermöglichen. Dieses Dokument bietet eine Übersicht über die Ordnerstruktur und deren jeweilige Aufgaben innerhalb des Gesamtsystems.
 
+Das Spiel selbst ist auf der Webseite beschrieben und die aktuellen Regeln dort herunterzuladen: https://www.erkenfara.com/index.php?title=Brettspiel
+
 * * *
 
 Projektstruktur
