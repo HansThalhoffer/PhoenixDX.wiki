@@ -1,3 +1,3 @@
 # Altanwendung
-[[Anmeldung-Alt|Anmeldung (alt)]]
-[[Truppenauswahl-Alt|Truppenauswahl (alt)]]
+[[Anmeldung-Alt|Anmeldung-Alt]]
+[[Truppenauswahl-Alt|TAnmeldung-Alt]]
