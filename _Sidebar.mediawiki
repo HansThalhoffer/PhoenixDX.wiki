@@ -5,3 +5,4 @@
 # Neuanwendung
 *[[Anmeldung-Neu]]
 *[[Bilanz-Neu]]
+*[[Analyse:-Truppenentwicklung]]
