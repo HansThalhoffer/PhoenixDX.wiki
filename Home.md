@@ -86,7 +86,7 @@ Detaillierte Ordnerbeschreibung
 *   **ExternalTables**: Externe Lookup-Tabellen für die Spielmechanik (z. B. `ReichTabelle.cs`) aktuell als Listen oder Dictionaries im Code.
 *   **Helper**: Hilfsklassen für Datenmanipulation, Ereignisargumente und geteilte Eigenschaften.
 *   **Program**: Klassen für Benutzereinstellungen, ViewModels und Logging.
-*   **View**: Verwalten von View-bezogener Logik (z. B. `Einnahmen.cs`).
+*   **View**: Hier findet die Datenmanipulation statt.
 
 **Wichtige Dateien:**
 *   `PhoenixModel.csproj`: Projektdatei für PhoenixModel.
