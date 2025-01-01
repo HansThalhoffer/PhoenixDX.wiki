@@ -1,4 +1,5 @@
-Das Fenster „Infos“ bietet eine Übersicht über Meldungen der Anwendung. Diese Meldungen werden in Kategorien eingeteilt und dienen zur Diagnose und Überwachung von Prozessen sowie zur Anzeige von Problemen in der Anwendung. Jede Meldung wird durch eine spezifische Farbe und Kategorie gekennzeichnet.
+Der Reiter „Infos“ bietet eine Übersicht über Meldungen der Anwendung. Diese Meldungen werden in Kategorien eingeteilt und dienen zur Diagnose und Überwachung von Prozessen sowie zur Anzeige von Problemen in der Anwendung. Jede Meldung wird durch eine spezifische Farbe und Kategorie gekennzeichnet.
+
 ![image](https://github.com/user-attachments/assets/ab586c70-43a8-4946-ac47-837710d40959)
 
 ---
