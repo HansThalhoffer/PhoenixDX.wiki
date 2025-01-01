@@ -1,5 +1,7 @@
 Das Fenster „Anwendungsmeldungen“ bietet eine Übersicht über Systemmeldungen der Anwendung sowie detaillierte Informationen zu einer ausgewählten Meldung. Es dient zur Diagnose und Überwachung von Prozessen und zeigt alle relevanten Informationen übersichtlich in zwei Bereichen: einer **Meldungsliste** und einem **Detailbereich**.
 
+**Wichtig**: dieses Fenster wird automatisch angezeigt, wenn ein wesentlicher Fehler in der Anwendung passiert. 
+
 ![image](https://github.com/user-attachments/assets/838424f0-d3b3-4872-853d-e346373eea6b)
 ---
 
