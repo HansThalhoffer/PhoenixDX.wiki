@@ -33,6 +33,9 @@ Am oberen Rand befinden sich Checkboxen, mit denen die angezeigten Meldungskateg
 - **Detaildialog**: Bei einem Doppelklick auf eine Meldung öffnet sich ein Dialogfenster mit detaillierten Informationen zur Meldung.
 - **Karteninteraktion**: Wenn eine Meldung Kartenkoordinaten enthält, bewegt sich die Karte automatisch zu der angegebenen Position.
 
+### Mausklick-Rechts-Funktion
+- **Karteninteraktion**: Wenn eine Meldung Kartenkoordinaten enthält, bewegt sich die Karte automatisch zu der angegebenen Position.
+
 ---
 
 ## Anwendungsbereich
