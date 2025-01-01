@@ -3,6 +3,7 @@
 *[[Truppenauswahl-Alt]]
 *[[Bilanz-Alt]]
 # Neuanwendung
-*[[Anmeldung-Neu]]
-*[[Bilanz-Neu]]
-*[[Analyse:-Truppenentwicklung]]
+*[[Anmeldung-(Neu)]]
+*[[Bilanz-(Neu)]]
+*[[Analyse:-Truppenentwicklung-(Neu)]]
+*[[Infos-(Neu)]]
