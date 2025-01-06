@@ -2,6 +2,7 @@
 *[[Anmeldung-(Alt)]]
 *[[Truppenauswahl-(Alt)]]
 *[[Bilanz-(Alt)]]
+*[[Rüstung-(Alt)]]
 # Neuanwendung
 *[[Anmeldung-(Neu)]]
 *[[Bilanz-(Neu)]]
