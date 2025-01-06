@@ -70,7 +70,7 @@ Unterhalb der Einheitenliste sind zwei bis drei Schaltflächen
 - **Auflösen**: einen Rüstungsauftrag stornieren (evtl. Einheit auflösen?)
 ---
 
-### 7. **Schaltflächen**
+### 8. **Schaltflächen**
 Am unteren Rand befinden sich verschiedene Schaltflächen für Aktionen:
 - **Bauwerk upgraden**: Das ausgewählte Bauwerk ausbauen
 - **Upgrade stornieren**: den Auftrag für den Ausbau des ausgewählten Bauwerks stornieren
