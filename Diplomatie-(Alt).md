@@ -1,5 +1,7 @@
 Das Fenster „Diplomatie“ dient der Verwaltung diplomatischer Beziehungen zwischen Reichen. Es ermöglicht der Spielleitung oder den Spielern, Wegerechte und Küstenrechte zu vergeben und zu verwalten. Die Diplomatie zwischen den verschiedenen Reichen wird in einer tabellarischen Form dargestellt.
 
+Issues: [#18](../issues/18)
+
 ---
 
 ## Aufbau des Fensters
