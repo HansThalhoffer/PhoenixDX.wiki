@@ -1,6 +1,6 @@
 Dieses Fenster wird von der Spielleitung genutzt, um die Daten eines **Kleinfeldes** in der Spielkarte zu pflegen und zu korrigieren. Es bietet die Möglichkeit, Details wie Gelände, zugehörige Reiche, Rüstorte, Baupunkte und Flussverbindungen zu bearbeiten. Zudem erlauben die Tabs „BW1“ und „BW2“ die Korrektur von Bauwerken wie Wällen und Straßen, die auf dem Kleinfeld vorhanden sind.
 
-Issues: [#25](../Issues/25)
+Issues: [#25](../issues/25)
 
 ![image](https://github.com/user-attachments/assets/dd49a042-dfee-4e59-80b1-2bdcbba8387d)
 
