@@ -9,3 +9,4 @@
 *[[Analyse:-Truppenentwicklung-(Neu)]]
 *[[Infos-(Neu)]]
 *[[Anwendungsmeldungen-(Neu)]]
+*[[Hauptfenster: Navigationsleiste (Neu)]]
