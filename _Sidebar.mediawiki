@@ -1,12 +1,21 @@
 # Altanwendung
 *[[Anmeldung-(Alt)]]
+*Hauptfenster
 **[[Hauptfenster: Befehlsleiste (Alt)]]
-*[[Truppenauswahl-(Alt)]]
-*[[Bilanz-(Alt)]]
+**[[Truppenauswahl-(Alt)]]
 *Phase 1 Rüsten
 **[[Rüstung-(Alt)]]
-*Spielleitung:
+*[[Spielleitung-(Alt)]], 
 **[[Spielleitung: Korrektur von Kartendaten (Alt)]]
+*Weitere Fenster und Befehle
+*[[Wirtschaft-(Alt)]], 
+**[[Bilanz-(Alt)]]
+*[[Diplomatie-(Alt)]], 
+*[[Zugverwaltung-(Alt)]], 
+*[[Verwaltung-(Alt)]], 
+*[[Programmende-(Alt)]], 
+*Info => [[Info-(Alt)]], 
+
 # Neuanwendung
 *[[Anmeldung-(Neu)]]
 *[[Bilanz-(Neu)]]
