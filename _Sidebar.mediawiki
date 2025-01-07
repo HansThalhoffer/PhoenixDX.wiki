@@ -1,5 +1,6 @@
 # Altanwendung
 *[[Anmeldung-(Alt)]]
+**[[Hauptfenster: Befehlsleiste (Alt)]]
 *[[Truppenauswahl-(Alt)]]
 *[[Bilanz-(Alt)]]
 *[[Rüstung-(Alt)]]
