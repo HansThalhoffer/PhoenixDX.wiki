@@ -18,7 +18,7 @@
 
 # Neuanwendung
 *[[Anmeldung-(Neu)]]
-*[[Bilanz-(Neu)]]
+*[[Bilanz-&-Schatzkammer-(Neu)]]
 *[[Analyse:-Truppenentwicklung-(Neu)]]
 *[[Infos-(Neu)]]
 *[[Anwendungsmeldungen-(Neu)]]
