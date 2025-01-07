@@ -1,5 +1,7 @@
 Das Fenster „Schenkung an“ dient dazu, Schenkungen zwischen Reichen zu verwalten. Es ermöglicht die Anzeige vergangener Schenkungen sowie die Eingabe neuer Schenkungen. Spieler können hier ihre Ressourcen strategisch verteilen, um Allianzen zu stärken oder andere Reiche zu unterstützen.
 
+Issues: [#26](../issues/26)
+
 ![image](https://github.com/user-attachments/assets/e39359d1-f806-47c2-be4a-120b283938fb)
 ---
 
