@@ -10,6 +10,7 @@
 *Weitere Fenster und Befehle
 *[[Wirtschaft-(Alt)]], 
 **[[Bilanz-(Alt)]]
+**[[Schatzkammer-(Alt)]]
 *[[Diplomatie-(Alt)]], 
 *[[Zugverwaltung-(Alt)]], 
 *[[Verwaltung-(Alt)]], 
