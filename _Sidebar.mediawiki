@@ -8,7 +8,7 @@
 *[[Spielleitung-(Alt)]], 
 **[[Spielleitung: Korrektur von Kartendaten (Alt)]]
 *Weitere Fenster und Befehle
-*[[Wirtschaft-(Alt)]], 
+*Wirtschaft-(Alt) 
 **[[Bilanz-(Alt)]]
 **[[Schatzkammer-(Alt)]]
 **[[Schenkung-(Alt)]]
