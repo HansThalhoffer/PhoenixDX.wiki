@@ -1,6 +1,7 @@
 Das Fenster „Bilanz“ bietet eine Übersicht über die **Geländeeinnahmen** und die **Gesamtstärken der Truppen**. Es dient dazu, die gesammelten Ressourcen und die Stärke verschiedener Truppentypen zu verwalten und anzuzeigen.
 
 Neue Anwendung: *[[Bilanz-&-Schatzkammer-(Neu)]]
+Issues: [#1](../issues/1)
 
 ![image](https://github.com/user-attachments/assets/6d937947-ab05-448e-a4ca-8f3ef9dce31e)
 ## Bereiche des Fensters
