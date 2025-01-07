@@ -3,8 +3,10 @@
 **[[Hauptfenster: Befehlsleiste (Alt)]]
 *[[Truppenauswahl-(Alt)]]
 *[[Bilanz-(Alt)]]
-*[[Rüstung-(Alt)]]
-*[[Spielleitung: Korrektur von Kartendaten (Alt)]]
+*Phase 1 Rüsten
+**[[Rüstung-(Alt)]]
+*Spielleitung:
+**[[Spielleitung: Korrektur von Kartendaten (Alt)]]
 # Neuanwendung
 *[[Anmeldung-(Neu)]]
 *[[Bilanz-(Neu)]]
