@@ -1,5 +1,7 @@
 Die Anmeldemaske „Start“ ist die erste Schnittstelle, die Benutzer sehen, wenn sie die Anwendung öffnen. Die Anwendung mit der Karte wird erst geladen, wenn die Maske erfolgreich abgeschlossen wurde.
 
+Issues: [#2](../issues/2), [#3](../issues/2),[#4](../issues/4)
+
 ![image](https://github.com/user-attachments/assets/ab50554e-ab6a-471f-92c2-e979fc6b241e)
 
 # 1. Anmeldung
