@@ -1,5 +1,3 @@
-# Beschreibung des Fensters „Diplomatie“
-
 Das Fenster „Diplomatie“ dient der Verwaltung diplomatischer Beziehungen zwischen Reichen. Es ermöglicht der Spielleitung oder den Spielern, Wegerechte und Küstenrechte zu vergeben und zu verwalten. Die Diplomatie zwischen den verschiedenen Reichen wird in einer tabellarischen Form dargestellt.
 
 ---
@@ -11,7 +9,7 @@ Das Fenster enthält zwei Tabs:
 - **Weltordnung** (aktiver Tab):
   - Ermöglicht die Verwaltung der Wegerechte und Küstenrechte zwischen den Reichen.
 - **Meine Verträge**:
-  - Vermutlich zur Anzeige spezifischer diplomatischer Verträge des aktuellen Reiches.
+  - Die gleiche Darstellung aber die Checkboxen sind alle veränderbar.
 
 ---
 
