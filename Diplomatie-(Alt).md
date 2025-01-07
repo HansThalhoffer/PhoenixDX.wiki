@@ -27,7 +27,7 @@ Die zentrale Tabelle enthält Informationen zu diplomatischen Beziehungen zwisch
   - Eine laufende Nummer zur Kennzeichnung der Reihenfolge der Einträge.
 
 - **Referenzreich**:
-  - Zeigt das Reich, das als Referenz für die diplomatische Beziehung dient (z. B. „Spielleitung“).
+  - Zeigt das Reich, das als Referenz für die diplomatische Beziehung dient und die Rechte einem anderen Reich gibt (Referenzreich ist das eigene Reich).
 
 - **Reich**:
   - Das Reich, mit dem die diplomatischen Beziehungen geregelt werden.
