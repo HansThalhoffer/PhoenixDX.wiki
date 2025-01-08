@@ -1,4 +1,5 @@
 # Altanwendung
+*[[Installation]]
 *[[Anmeldung-(Alt)]]
 *Hauptfenster
 **[[Hauptfenster: Befehlsleiste (Alt)]]
