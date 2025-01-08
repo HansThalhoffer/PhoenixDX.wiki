@@ -1,5 +1,4 @@
 # Altanwendung
-*[[Installation]]
 *[[Anmeldung-(Alt)]]
 *Hauptfenster
 **[[Hauptfenster: Befehlsleiste (Alt)]]
@@ -20,6 +19,7 @@
 *Info => [[Info-(Alt)]], 
 
 # Neuanwendung
+*[[Installation]]
 *[[Anmeldung-(Neu)]]
 *[[Bilanz-&-Schatzkammer-(Neu)]]
 *[[Analyse:-Truppenentwicklung-(Neu)]]
