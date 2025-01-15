@@ -28,19 +28,23 @@ Projektstruktur
     |   |-- dbErkenfara
     |   |-- dbPZE
     |   |-- dbZugdaten
+    |   |-- EventsAndArgs
     |   |-- ExternalTables
     |   |-- Helper
     |   |-- Program
     |   |-- View
+    |   |-- ViewModel
     |   |-- PhoenixModel.csproj
     |
     |-- PhoenixWPF
     |   |-- CrossRef
     |   |-- Database
+    |       |-- Generatoren
     |   |-- Dialogs
     |   |-- Helper
     |   |-- Host
     |   |-- Pages
+    |       |-- Converter
     |   |-- Program
     |   |-- PhoenixWPF.csproj
     |
@@ -83,10 +87,12 @@ Detaillierte Ordnerbeschreibung
 *   **dbErkenfara**: Access-Datenbank enthält Kartendaten
 *   **dbPZE**: Access-Datenbank enthält zentrale Daten für die alte Anwendung
 *   **dbZugdaten**: Access-Datenbank für das aktuelle Reich im aktuellen Zugmonat 
+*   **EventsAndArgs**: Ereignisse und die dazu passenden Argumente
 *   **ExternalTables**: Externe Lookup-Tabellen für die Spielmechanik (z. B. `ReichTabelle.cs`) aktuell als Listen oder Dictionaries im Code.
 *   **Helper**: Hilfsklassen für Datenmanipulation, Ereignisargumente und geteilte Eigenschaften.
 *   **Program**: Klassen für Benutzereinstellungen, ViewModels und Logging.
 *   **View**: Hier findet die Datenmanipulation statt.
+*   **ViewModel**: Datenklassen, die nicht 1:1 aus der Datenbank stammen, zB Basisklassen der dbKlassen, Berechnungsklassen für die Darstellung 
 
 **Wichtige Dateien:**
 *   `PhoenixModel.csproj`: Projektdatei für PhoenixModel.
@@ -99,15 +105,17 @@ Detaillierte Ordnerbeschreibung
 **Unterordner:**
 *   **CrossRef**: Cross-References für GUI-Komponenten.
 *   **Database**: Verarbeitet Dateninteraktionen für die WPF-Anwendung (z. B. `AccessDatabase.cs`, `DatabaseLoader.cs`).
+*   **-- Generatoren**: Erzeugung von Klassen aus Datentabellen, Erzeugung von Testdaten in Zug "999"
 *   **Dialogs**: WPF-Dialogfenster für Benutzerinteraktionen, wie `PasswordDialog.xaml` und `StartDialog.xaml`.
 *   **Helper**: Hilfsklassen für die Verarbeitung von WPF-spezifischer Logik, wie `DrawingWPFinMonoGame.cs` und `FileSystem.cs`.
 *   **Host**: Host-spezifische Dateien zur Verwaltung des DirectX Fensters (`HwndMouseEventArgs.cs`, `HwndWrapper.cs`).
 *   **Pages**: Enthält WPF-Seiten, um sie in die Tabcontrols oder Dialoge zu laden
+*   **-- Converter**: Konvertierung der Werte, um per Databinding der Pages die UI zu steuern
 *   **Program**: Kernlogik der WPF-Anwendung.
 
 **Wichtige Dateien:**
-*   `Program/SpielWPF.cs`: WPF Hauptklasse für die Steuerung
-*   `Program/Main.cs`: Klasse für die Initalisierung und Grobsteuerung der Anwendung
+*   `Program/SpielWPF.cs`: WPF Hauptklasse für die Steuerung, dort landen alle Events von SpielDX
+*   `Program/Main.cs`: Klasse für die Initalisierung und Datenbereitstellung der Anwendung
 *   `PhoenixWPF.csproj`: Projektdatei für PhoenixWPF.
 *   `App.xaml`: Definition der WPF-Anwendung.
 *   `MainWindow.xaml`: Hauptfenster der WPF-Anwendung.
@@ -116,7 +124,7 @@ Detaillierte Ordnerbeschreibung
 
 ### 4. **Redistribute**
 
-**Zweck:** Beinhaltet Dateien, die für die Bereitstellung benötigt werden, darunter Bibliotheken und Abhängigkeiten.
+**Zweck:** Beinhaltet Dateien, die für die Bereitstellung benötigt werden, darunter auch ein aktueller ODBC Treiber
 
 * * *
 
