@@ -1,0 +1,1 @@
+Der Menüpunkt **Programmende** macht genau, was der Name sagt
