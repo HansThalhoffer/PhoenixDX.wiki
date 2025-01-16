@@ -23,7 +23,7 @@
 **[[HS Form reaktivieren-(Alt)]]
 **[[Beförderungen-(Alt)]]
 *[[Programmende-(Alt)]], 
-*Info => [[Info-(Alt)]], 
+*[[Info-(Alt)]], 
 
 # Neuanwendung
 *[[Installation]]
