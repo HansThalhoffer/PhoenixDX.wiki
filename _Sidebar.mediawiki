@@ -6,7 +6,7 @@
 *Phase 1 Rüsten
 **[[Rüstung-(Alt)]]
 *[[Spielleitung-(Alt)]], 
-**[[Spielleitung: Korrektur von Kartendaten (Alt)]]
+
 *Weitere Fenster und Befehle
 *Wirtschaft-(Alt) 
 **[[Bilanz-(Alt)]]
@@ -15,6 +15,8 @@
 *[[Diplomatie-(Alt)]], 
 *[[Zugverwaltung-(Alt)]], 
 *[[Verwaltung-(Alt)]], 
+**[[Spielleitung: Korrektur von Kartendaten (Alt)]]
+**[[Spielleitung: Bestiarium (Alt)]]
 **[[Lehensvergabe-(Alt)]],
 **[[Personal-(Alt)]],
 *[[Programmende-(Alt)]], 
