@@ -21,6 +21,7 @@
 # Neuanwendung
 *[[Installation]]
 *[[Anmeldung-(Neu)]]
+*[[Zugwechsel-(Neu)]]
 *[[Bilanz-&-Schatzkammer-(Neu)]]
 *[[Analyse:-Truppenentwicklung-(Neu)]]
 *[[Infos-(Neu)]]
