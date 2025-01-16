@@ -1,0 +1,1 @@
+Diese Funktion in der Altanwendung dient dazu, das schwebende Fenster mit den Heeresstärken [[Truppenauswahl-(Alt)]] wieder sichtbar zu machen, falls es geschlossen wurde. 
