@@ -1,0 +1,1 @@
+Über den Menüpunkt "Extras-> Zug Wechseln" kann der aktuelle Zug verlassen und ein anderer Zug aufgerufen werden. Dabei kann auch das Reich gewechselt werden. Es taucht wie beim Programmstart die Anmeldemaske vor einer leeren Karte auf.
