@@ -1,6 +1,6 @@
 Das Fenster **„Lehensvergabe“** dient der Verwaltung und Zuweisung von Lehen innerhalb des Spiels. Es ermöglicht die Vergabe von Rüstorten an Charaktere, jedoch ist die Funktionalität aktuell noch nicht vollständig implementiert. Ein Warnhinweis am unteren Rand weist darauf hin, dass die eingegebenen Daten später überschrieben werden.
 
-[image](https://github.com/user-attachments/assets/f4b7e812-f7e1-493c-9e3d-67a821c267d2)
+![image](https://github.com/user-attachments/assets/f4b7e812-f7e1-493c-9e3d-67a821c267d2)
 
 
 ---
