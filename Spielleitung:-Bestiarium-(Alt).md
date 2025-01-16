@@ -1,4 +1,5 @@
 Das Fenster **„Bestiarium“** dient zur Verwaltung und Anzeige von Kreaturen und militärischen Einheiten innerhalb des Spiels. Es ermöglicht das Durchsuchen und Bearbeiten verschiedener Wesen und Heere, zeigt deren Eigenschaften und Stärken an und bietet eine visuelle Darstellung der gewählten Einheit.
+
 ![image](https://github.com/user-attachments/assets/0097825b-68c2-49d8-a6ee-cfb636b3eb97)
 ---
 
