@@ -42,8 +42,12 @@ Die Tabelle ist in mehrere Spalten unterteilt, die folgende Informationen anzeig
 6. **Monat**: Der Monat, in dem die jeweilige Schenkung durchgeführt wurde.
 
 ***
+## 3. TODO **Geld verschenken**
+Der Tab erlaubt das Verschenken von Geld an andere Nationen
 
-## 3. TODO **Erwartete Einnahmen**
+***
+
+## 4. TODO **Erwartete Einnahmen**
 Der Tab zeigt ein Grid von Geländetypen und deren jeweilige Einnahmen in Goldstücken (GS) für jedes Reich (pro Reihe). 
 In den Spalten befinden sich die die Anzahl der Geländetypen und Gebäude, die Einnahmen erbringen
 Die erste Spalte ist die automatisch berechnete Gesamteinnahmen.
