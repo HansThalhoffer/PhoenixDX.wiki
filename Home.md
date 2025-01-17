@@ -30,6 +30,7 @@ Projektstruktur
     |   |-- dbZugdaten
     |   |-- EventsAndArgs
     |   |-- ExternalTables
+    |   |-- Extensions
     |   |-- Helper
     |   |-- Program
     |   |-- View
@@ -89,6 +90,7 @@ Detaillierte Ordnerbeschreibung
 *   **dbZugdaten**: Access-Datenbank für das aktuelle Reich im aktuellen Zugmonat 
 *   **EventsAndArgs**: Ereignisse und die dazu passenden Argumente
 *   **ExternalTables**: Externe Lookup-Tabellen für die Spielmechanik (z. B. `ReichTabelle.cs`) aktuell als Listen oder Dictionaries im Code.
+*   **Extensions**: Um die Datenbankklassen möglichst knapp zu gestalten, werden funktionale Extensions verwendet
 *   **Helper**: Hilfsklassen für Datenmanipulation, Ereignisargumente und geteilte Eigenschaften.
 *   **Program**: Klassen für Benutzereinstellungen, ViewModels und Logging.
 *   **View**: Hier findet die Datenmanipulation statt.
