@@ -59,6 +59,7 @@ Die Liste zeigt verschiedene **Truppentypen** und deren Ergänzungen:
 ## **Funktionalität des Fensters**
 - **Anzeige aller Truppen auf der Karte**:
   - Jede Einheit wird mit Standort, Truppenstärke und Ausrüstung dargestellt.
+  - Durch die Auswahl einer Einheit, springt die Karte zu der ausgewählten Einheit
 
 - **Sortierung aller Truppen auf der Karte**:
   - Die Liste kann sortiert werden durch ein Klick auf die Überschrift der jeweiligen Spalte
