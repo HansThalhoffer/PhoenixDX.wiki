@@ -27,10 +27,15 @@
 
 # Neuanwendung
 *[[Installation]]
-*[[Anmeldung-(Neu)]]
-*[[Zugwechsel-(Neu)]]
-*[[Bilanz-&-Schatzkammer-(Neu)]]
-*[[Analyse:-Truppenentwicklung-(Neu)]]
-*[[Infos-(Neu)]]
-*[[Anwendungsmeldungen-(Neu)]]
 *[[Hauptfenster: Navigationsleiste (Neu)]]
+*'''Dialoge'''
+**[[Anmeldung-(Neu)]]
+**[[Zugwechsel-(Neu)]]
+**[[Bilanz-&-Schatzkammer-(Neu)]]
+**[[Analyse:-Truppenentwicklung-(Neu)]]
+**[[Anwendungsmeldungen-(Neu)]]
+*'''Tabreiter unten rechts'''
+*[[Infos-(Neu)]]
+*[[Truppen-Auswahl-(Neu)]]
+
+
