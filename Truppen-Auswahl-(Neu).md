@@ -4,12 +4,12 @@ Das Fenster **„Figurenverwaltung“** dient zur Verwaltung und Anzeige von mil
 ---
 ## **Aufbau des Fensters**
 
-### **1. Navigationsleiste (oben)**
+### **Navigationsleiste (oben)**
 Das Fenster enthält mehrere **Tabs** zur Organisation verschiedener Verwaltungsfunktionen:
-- **Eigenschaften**: Vermutlich für detaillierte Einheiteneigenschaften.
-- **Infos**: Eventuell für Status-Updates oder Nachrichten.
+- _Eigenschaften_: Detaillierte Eigenschaften des ausgewählten Objekts (Spielfigur, Rüstort, Kleinfeld).
+- _Infos_: Status-Updates oder Nachrichten.
 - **Figuren**: **Aktiver Tab**, zeigt Truppen und ihre Details.
-- **Rüstorte**: Verwaltung und Standorte von militärischen Stützpunkten.
+- _Rüstorte_: Verwaltung und Standorte von militärischen Stützpunkten.
 
 ---
 
