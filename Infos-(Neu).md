@@ -5,7 +5,7 @@ Der Reiter „Infos“ bietet eine Übersicht über Meldungen der Anwendung. Die
 ### **Navigationsleiste (oben)**
 Das Fenster ist in mehrere **Tabs** unterteilt:
 - _Eigenschaften_ – möglicherweise allgemeine Informationen zu Rüstorten oder Bauwerken.
-- **Infos** – **aktiver Tab**,könnte Statusnachrichten oder Systemlogs enthalten.
+- **Infos** – **aktiver Tab**, enthält Statusnachrichten oder Systemlogs
 - _Figuren_ – eventuell für Charaktere oder militärische Einheiten.
 - _Rüstorte_ – in dem Rüstorte und Bauwerke verwaltet werden.
 
