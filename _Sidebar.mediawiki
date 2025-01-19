@@ -35,7 +35,9 @@
 **[[Analyse:-Truppenentwicklung-(Neu)]]
 **[[Anwendungsmeldungen-(Neu)]]
 *'''Tabreiter unten rechts'''
+*[[Eigenschaften-(Neu)]]
 *[[Infos-(Neu)]]
 *[[Truppen-Auswahl-(Neu)]]
+*[[Rüstorte-(Neu)]]
 
 
