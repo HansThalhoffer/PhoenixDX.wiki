@@ -56,27 +56,18 @@ Die Liste zeigt verschiedene **Truppentypen** und deren Ergänzungen:
 
 ---
 
-### **4. Steuerungselemente (unten)**
-- **Hexagonales Symbol (links unten)**:
-  - Könnte für eine Karte oder eine taktische Darstellung der Einheiten stehen.
-- **Tür-Symbol (rechts unten)**:
-  - Wahrscheinlich eine Funktion zum **Schließen** oder Speichern der Änderungen.
-
----
-
 ## **Funktionalität des Fensters**
 - **Anzeige aller Truppen auf der Karte**:
   - Jede Einheit wird mit Standort, Truppenstärke und Ausrüstung dargestellt.
+
+- **Sortierung aller Truppen auf der Karte**:
+  - Die Liste kann sortiert werden durch ein Klick auf die Überschrift der jeweiligen Spalte
   
 - **Strategische Verwaltung**:
   - Übersicht über Kampfkraft, Spezialausrüstung und Positionen zur besseren Truppenplanung.
 
-- **Filterbare Einheitenliste**:
+- NOCH NICHT UMGESEZT: **Filterbare Einheitenliste**:
   - Der Benutzer kann gezielt nach bestimmten Truppen suchen und deren Standorte analysieren.
-
-- **Erweiterung mit weiteren Spalten**:
-  - Möglich, dass zusätzliche Informationen wie Kommandanten oder Beschreibungen später genutzt werden.
-
 ---
 
 ## **Anwendungsbereich**
@@ -90,12 +81,3 @@ Dieses Fenster wird für folgende Zwecke genutzt:
 3. **Überwachung von Truppenbewegungen**:
    - Erkennen, welche Einheiten sich wo befinden.
 
----
-
-## **Zusammenfassung**
-- **Zweck**: Verwaltung und strategische Planung von militärischen Einheiten.
-- **Funktionen**:
-  - Anzeige von Einheiten, Stärke und Standort.
-  - Verwaltung von Spezialausrüstungen wie Katapulten und Pferden.
-  - Koordinatenbasierte Positionsbestimmung.
-- **Zielgruppe**: Spieler und Spielleitung zur **Überwachung und Steuerung von Truppenbewegungen**.
