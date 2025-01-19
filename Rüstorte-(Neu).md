@@ -5,7 +5,7 @@ Das Fenster **„Rüstorte“** dient der Verwaltung und Übersicht von militär
 
 ## **Aufbau des Fensters**
 
-### **1. Navigationsleiste (oben)**
+### **Navigationsleiste (oben)**
 Das Fenster ist in mehrere **Tabs** unterteilt:
 - _Eigenschaften_ – möglicherweise allgemeine Informationen zu Rüstorten oder Bauwerken.
 - _Infos_ – könnte Statusnachrichten oder Systemlogs enthalten.
@@ -14,7 +14,7 @@ Das Fenster ist in mehrere **Tabs** unterteilt:
 
 ---
 
-### **2. Tabellarische Übersicht (Grid)**
+### **Tabellarische Übersicht (Grid)**
 Die zentrale Tabelle zeigt eine Liste von **Rüstorten und Bauwerken** mit ihren **Koordinaten, Baupunkten und Namen**. Die **Spalten der Tabelle** sind:
 
 - **Bezeichner**:
