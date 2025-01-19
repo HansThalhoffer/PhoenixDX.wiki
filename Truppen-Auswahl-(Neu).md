@@ -1,4 +1,5 @@
 Das Fenster **„Figurenverwaltung“** dient zur Verwaltung und Anzeige von militärischen Einheiten auf der Karte. Es listet Truppenverbände, ihre Standorte, Stärke und Ausrüstung in einer tabellarischen Form auf. Die Informationen ermöglichen eine **strategische Planung und Koordination** von Truppenbewegungen und Kämpfen.
+
 ![image](https://github.com/user-attachments/assets/f9b9ad7d-e630-457d-89c5-076489627beb)
 ---
 ## **Aufbau des Fensters**
