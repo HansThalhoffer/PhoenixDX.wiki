@@ -71,6 +71,56 @@ Die Liste zeigt verschiedene **Truppentypen** und deren Ergänzungen:
   - Der Benutzer kann gezielt nach bestimmten Truppen suchen und deren Standorte analysieren.
 ---
 
+# Beschreibung des Kontextmenüs zur Truppenfilterung
+
+![image](https://github.com/user-attachments/assets/d95af1a7-7892-43d5-b1b5-644e9d481a87)
+
+Das **Kontextmenü** dient der **Filterung und Anzeige von Truppen** in der **Einheitenliste**. Durch Auswahl einer der Optionen kann der Benutzer die sichtbaren Truppen auf bestimmte Typen oder Eigenschaften eingrenzen, um eine bessere Übersicht und gezieltere Verwaltung zu ermöglichen.
+
+---
+
+## **Funktionalität des Menüs**
+Das Menü bietet verschiedene **Filteroptionen**, um bestimmte Truppenarten oder Gruppen hervorzuheben. Die verfügbaren Optionen sind:
+
+1. **Alle zeigen** (✔ Aktiviert)  
+   - Standardoption: Zeigt **alle Truppen** ohne Einschränkung an.
+
+2. **Alle ohne Befehl zeigen**  
+   - Zeigt nur **Truppen, die keinen aktiven Befehl** haben.
+   - Praktisch, um vergessene oder ungenutzte Einheiten zu identifizieren.
+
+3. **Nur Charaktere**  
+   - Filtert die Liste, sodass nur **charaktergebundene Einheiten** angezeigt werden.
+
+4. **Nur Kreaturen**  
+   - Zeigt nur **Kreaturen oder nicht-menschliche Truppen**.
+
+5. **Nur Krieger**  
+   - Filtert die Liste auf **Kriegertruppen**.
+
+6. **Nur Reiter**  
+   - Zeigt nur **berittene Einheiten** (z. B. Kavallerie).
+
+7. **Nur Schiffe**  
+   - Filtert die Liste, um nur **Schiffseinheiten** anzuzeigen.
+
+8. **Nur Zauberer**  
+   - Zeigt nur **magiebegabte Einheiten**.
+
+9. **Nur Fernkämpfer**  
+   - Filtert die Liste, um **Bogenschützen, Katapulte oder andere Fernkampfeinheiten** anzuzeigen.
+
+10. **Nur Truppen mit Gold**  
+   - Zeigt nur **Truppen, die Gold besitzen**.
+   - Nützlich, um wirtschaftliche oder strategische Truppenbewegungen zu planen.
+
+---
+
+- **Schnelle Übersicht**: Truppen nach Typ oder Status filtern, um gezielt zu agieren.
+- **Effiziente Befehlsverwaltung**: Identifizieren von Einheiten ohne aktiven Auftrag.
+- **Strategische Entscheidungen**: Planung von Bewegung, Kampf oder Ressourcennutzung anhand bestimmter Truppenkategorien.
+
+
 ## **Anwendungsbereich**
 Dieses Fenster wird für folgende Zwecke genutzt:
 1. **Truppenkoordination**:
