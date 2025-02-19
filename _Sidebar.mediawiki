@@ -40,4 +40,7 @@
 **[[Truppen-Auswahl-(Neu)]]
 **[[Rüstorte-(Neu)]]
 
+#Regelfragen
+**[[Kaianlagen - Bug im alten Tool]]
+**[[Brückenbau - Bug im alten Tool]]
 
