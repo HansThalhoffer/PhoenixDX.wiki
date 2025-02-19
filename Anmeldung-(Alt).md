@@ -34,8 +34,10 @@ Issues: [#2](../issues/2), [#3](../issues/2), [#4](../issues/4)
    * Klicken Sie auf den „Infos“-Button neben dem „Zugmonat“-Dropdown-Menü, um zusätzliche Informationen abzurufen.
 ## **Korrigierte SZ einlesen:**
    * Theoretisch konnte die SL Korrekturen und Verluste in die Zug DB eintragen und den Reichen zurück geben, die diese dann wieder einlesen. Macht die SL aber immer mit der Hand, da die Reiche ja schon weiter geplant haben könnten.
+_entfällt im neuen Tool_
 ## **ZUG Rücklesen:**
-   * Klicken Sie auf den „ZUG Rücklesen“-Button, um Zug-Daten aus dem System zu exportieren oder anzuzeigen.
+* holt die Daten auf den Stand, den die Spielleitung erhalten hatte. Falls irgendwer noch danach rumgefummelt hat
+_entfällt im neuen Tool - wer fummelt muss die Daten aus dem Netzwerk holen_
 
 # Fehlerbehebung 
 
