@@ -33,10 +33,9 @@ Issues: [#2](../issues/2), [#3](../issues/2), [#4](../issues/4)
 ## **Infos anzeigen:**
    * Klicken Sie auf den „Infos“-Button neben dem „Zugmonat“-Dropdown-Menü, um zusätzliche Informationen abzurufen.
 ## **Korrigierte SZ einlesen:**
-   * Klicken Sie auf den „Korrigierten SZ einlesen“-Button, um korrigierte SZ-Daten in das System zu importieren.
-   * Wählen Sie die entsprechende Datei aus und bestätigen Sie den Import.
+   * Theoretisch konnte die SL Korrekturen und Verluste in die Zug DB eintragen und den Reichen zurück geben, die diese dann wieder einlesen. Macht die SL aber immer mit der Hand, da die Reiche ja schon weiter geplant haben könnten.
 ## **ZUG Rücklesen:**
-   * Klicken Sie auf den „ZUG Rücklesen“-Button, um ZUG-Daten aus dem System zu exportieren oder anzuzeigen.
+   * Klicken Sie auf den „ZUG Rücklesen“-Button, um Zug-Daten aus dem System zu exportieren oder anzuzeigen.
 
 # Fehlerbehebung 
 
