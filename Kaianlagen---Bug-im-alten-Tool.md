@@ -3,6 +3,6 @@ Eine Kaianlage ermöglicht eine schnellere Überquerung einer Küstenlinie. Denn
 Der Bau einer Kaianlage dauert einen Monat.
 Baupunkte:    60        Preis:    3.000 GS
 
->> In dem alten Tool konnte man auch höher als Höhenstufe 1 eine Kai-Anlage bauen.
+> In dem alten Tool konnte man auch höher als Höhenstufe 1 eine Kai-Anlage bauen.
 
-Dieser Fehler wird im neuen Tool behoben. Evtl. fehlerhaft gebaute Kai-Anlagen sollten verschoben werden.
+> Dieser Fehler wird im neuen Tool behoben. Evtl. fehlerhaft gebaute Kai-Anlagen sollten verschoben werden.
