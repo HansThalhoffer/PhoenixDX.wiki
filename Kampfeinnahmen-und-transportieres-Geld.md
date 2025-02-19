@@ -9,7 +9,8 @@ Es gibt im Tool Quellen von Geld
 
 > Transportierte GS entstehen aus Schenkungen, Handel, der nicht über eine gemeinsame Grenze, sondern per Truppentransport vollzogen wird. Schenkungen als transportierte GS können erfolgen, wenn zwei befreundete Truppen auf einem Kleinfeld sind und eine Truppe der anderen ebenfalls transportierte GS oder Kampfeinnahmen übergibt. Schenkungen können auch erfolgen, wenn eine befreundete Truppe in einem Rüstort sich befindet. Die Schenkung kann von der Truppe vollzogen werden, wenn diese GS oder Kampfeinnahmen transportiert. Oder die Schenkung kann von dem befreundeten Reich an die Truppe erfolgen, die damit transportierte GS erhält.
 
-Betroffene Regeln
+Betroffene Regeln:
+
 3.2	Einnahmen
 Jeweils am Ende des  4. Monats, Larn, und 8. Monats, Agul, werden die Steuern eingetrieben, welche dann in Form von Goldstücken, kurz GS (1 GS = 10 Silberstücke = 100 Kupferstücke / 1 Goldstück beansprucht eine Transportkapazität von 0), dem jeweiligen Reich im darauf folgenden Rüstmonat (Hawar und Hel) zur Verfügung stehen. Diese Steuern ergeben sich aus der Wertigkeit der Gemarken = Geländeeinnahmen. Zusätzlich können weitere sonstige und besondere Einnahmen hinzu kommen. Dies sind Einnahmen aus Verkäufen, Kampf, Schenkungen in Goldform oder Einnahmen aus Wagenrennen. 
 
