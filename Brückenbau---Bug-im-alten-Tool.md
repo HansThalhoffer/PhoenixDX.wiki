@@ -8,3 +8,4 @@ Baupunkte:    60        Preis:    3.000 GS
 
 > Das Thema ist bekannt, der Regeltext passt zum Tool. Im Tool müssen allerdings die Kosten halbiert werden, da ja technisch zwei halbe Bauwerke.
 > Das ist im alten und im neuen Tool zu erreichen. In der Datenbank "crossref.mdb" in der Tabelle "Kosten" die beiden Wert halbieren.
+![image](https://github.com/user-attachments/assets/2ada4309-8dbc-48b1-b5f6-def66b8203fd)
