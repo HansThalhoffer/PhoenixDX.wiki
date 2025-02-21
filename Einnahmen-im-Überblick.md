@@ -14,7 +14,8 @@ b. **Sonstige Einnahmen**
 c. **Besondere Einnahmen (Kampfeinnahmen)**  
    - Entstehen bei **gewonnenen Nahkämpfen** (siehe 5.5).  
    - Bleiben zunächst an die **Truppe** gebunden, die sie erbeutet hat.  
-   - Werden erst durch **Transport in den eigenen Rüstort** bzw. durch **Delokalisierung** (Einbuchung in den Reichsschatz) frei verfügbar.  
+   - Werden erst durch **Transport in den eigenen Rüstort** genau und nur dort verrüstbar
+   - Oder durch **Delokalisierung** (Einbuchung in den Reichsschatz) überall verfügbar, sind aber dann gewöhnliche Einnahmen und können nur in Rüstmonaten verrüstet werden.  
    - Gelten, so lange sie an die Truppe gebunden sind, als „besondere Einnahmen“.
 
 ---
@@ -47,7 +48,7 @@ c. **Besondere Einnahmen (Kampfeinnahmen)**
   - Dann kann das Gold (bzw. die Güter) direkt am Monatsende übertragen und sofort gutgeschrieben werden.  
 - **Keine gemeinsame Grenze**:  
   - Dann muss das Geschenk (z. B. Gold) **physisch per Heer** transportiert werden und auf dem Spielfeld übergeben werden.  
-  - Danach wird es als Schenkung transportiert und sobald die Truppe es in einem eigenen Rüstort delokalsieren kann in den Reichsschatz des Empfängers übertragen und steht wie gewöhnliche Einnahmen zur Verfügung.
+  - Danach wird es als Schenkung transportiert und sobald die Truppe es in einem eigenen Rüstort delokalisiert hat in den Reichsschatz des Empfängers übertragen und steht wie gewöhnliche Einnahmen zur Verfügung.
 
 ### 3.3 Wagenrennen
 - Gewinne/Beute fließen in den Staatsschatz, wenn der Charakter das Preisgeld an den Staatsschatz weitergibt.
@@ -59,8 +60,8 @@ c. **Besondere Einnahmen (Kampfeinnahmen)**
 - Entstehen durch **gewonnene Nahkämpfe** (siehe Regel 5.5).  
 - „Kampfeinnahmen“ heißen ab dem Moment der Zuordnung zu einer Truppe **„besondere Einnahmen“**.
 - **Transport/Delokalisierung**:  
-  - Besondere Einnahmen bleiben an die sie tragende Truppe gebunden, bis sie in einen **eigenen Rüstort** gebracht und dort „delokalisiert“ werden.  
-  - Erst **nach** dieser Delokalisierung stehen sie dem Reich uneingeschränkt zur Verfügung (können zum Rüsten genutzt werden usw.).
+  - Besondere Einnahmen bleiben an die sie tragende Truppe gebunden, bis sie in einen **eigenen Rüstort** gebracht und dort sofort "verrüstet" oder „delokalisiert“ werden.  
+  - Erst **nach** dieser Delokalisierung stehen sie dem Reich überall zur Verfügung (können zum Rüsten im Rüstmonat genutzt werden usw.).
 - **Besonderheit bei Verlust oder Schenkung**:  
   - Wird eine Truppe mit „besonderen Einnahmen“ besiegt, gehen diese als **Beute** an das Siegerheer über und behalten den Status „besondere Einnahmen“ beim neuen Besitzer.
   - Werden besondere Einnahmen an ein befreundetes Reich verschenkt, bleiben sie besondere Einnahmen. Der Status ändert sich nicht und auch nicht der Umgang damit.
@@ -69,7 +70,7 @@ c. **Besondere Einnahmen (Kampfeinnahmen)**
 1. Armee X (Reich F) gewinnt einen Nahkampf und erbeutet 10000 GS.  
    - Diese 10000 GS sind jetzt **Kampfeinnahmen** und gehen nahtlos in den Status „besondere Einnahmen“ über, solange sie an der Armee sind.  
 2. Armee X bringt die 1000 GS in den eigenen Rüstort und „delokalisiert“ sie dort in den Reichsschatz.  
-   - Jetzt sind diese 1000 GS **frei verfügbar** und können zum Rüsten in jedem Monat eingesetzt werden.
+   - Jetzt sind diese 1000 GS **frei verfügbar** und können zum Rüsten in einem Rüstmonat eingesetzt werden.
 
 ---
 
