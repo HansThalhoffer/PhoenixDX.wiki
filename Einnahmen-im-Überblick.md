@@ -150,7 +150,7 @@ Gelände, soweit sie zusammenhängend sind, gelten als in Besitz genommen, sobal
 Verkäufe und Schenkungen aller Art werden am Ende des Zuges übertragen und vom eigenen Kapital abgezogen und sofort dem Empfänger gutgeschrieben, sofern die Reiche Reichsgebietsteile besitzen, die direkt aneinandergrenzen und in denen sich je ein Rüstort befindet - oder bei Reichen ohne gemeinsame Grenzen in das Reichsgebiet des Empfängers TRANSPORTIERT wurden. (siehe 4.3) 
 Sonstige Einnahmen sind in allen Monaten möglich. Sie fließen dem Staatsschatz zu und werden wie gewöhnliche Einnahmen behandelt.
 
-## 3.2.3	besondere Einnahmen
+### 3.2.3	besondere Einnahmen
 Besondere Einnahmen sind Kampfeinnahmen. Diese Einnahmen werden mit der Einheit transportiert, die sie erzielt hat, oder einer anderen Einheit, der sie übergeben wurden. Diese Gelder müssen erst in einen eigenen Rüstort transportiert werden, um zur Verfügung zu stehen. Nur in diesem können sie im nächsten Monat, zu den Bedingungen wie unter Rüsten beschrieben und unabhängig von den Rüstmonaten, verrüstet werden. Oder sie werden delokalisiert, also dem Reichsschatz zugeordnet, sind dann aber wie sonstige Einnahmen zu behandeln. Diese Gelder müssen auf dem Heereszugblatt unter Besonderes bei dem transportierenden Heer so lange eingetragen werden, wie sie bei dem Heer sind und besondere Einnahmen bleiben.
 Kampfeinnahmen entstehen, wie es der Name schon sagt, bei gewonnenen Nahkämpfen. (siehe 5.5.) Durch Kampf erzielte Einnahmen sind besondere Einnahmen.
 
