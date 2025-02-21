@@ -88,7 +88,7 @@ c. **Besondere Einnahmen (Kampfeinnahmen)**
 3. **Gold (normale Einnahme) vs. Gold (besondere Einnahme)**  
    - Normales Gold (bereits im Reichsschatz oder durch sonstige Einnahmen entstanden) kann über eine **gemeinsame Grenze** sofort verschenkt/übertragen werden (am Monatsende).  
    - Besondere Einnahmen (z. B. erbeutetes Gold in einer Armee) müssen auf dem Feld übergeben werden, wenn man es einem anderen Heer/Reich schenken oder übertragen möchte.  
-   - Auch nach einer Schenkung/Übergabe **bleibt** es „besondere Einnahme“, bis der neue Besitzer sie delokalisiert.
+   - Auch nach einer Schenkung/Übergabe **bleibt** es „besondere Einnahme“, bis der neue Besitzer sie delokalisiert oder als besondere Einnahmen in einem eigenen Rüstort verrüstet
 
 ---
 
