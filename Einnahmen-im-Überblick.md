@@ -128,16 +128,16 @@ c. **Besondere Einnahmen (Kampfeinnahmen)**
   - Gold (auch „besondere Einnahmen“) hat **keinen Raumpunktverbrauch**, aber kann nur **einmal pro Monat** bewegt/übergeben werden.  
 
 
-Betroffene Regeln:
+# Betroffene Regeln:
 
-3.2	Einnahmen
+## 3.2	Einnahmen
 Jeweils am Ende des  4. Monats, Larn, und 8. Monats, Agul, werden die Steuern eingetrieben, welche dann in Form von Goldstücken, kurz GS (1 GS = 10 Silberstücke = 100 Kupferstücke / 1 Goldstück beansprucht eine Transportkapazität von 0), dem jeweiligen Reich im darauf folgenden Rüstmonat (Hawar und Hel) zur Verfügung stehen. Diese Steuern ergeben sich aus der Wertigkeit der Gemarken = Geländeeinnahmen. Zusätzlich können weitere sonstige und besondere Einnahmen hinzu kommen. Dies sind Einnahmen aus Verkäufen, Kampf, Schenkungen in Goldform oder Einnahmen aus Wagenrennen. 
 
-3.2.1	gewöhnliche Einnahmen
+### 3.2.1	gewöhnliche Einnahmen
 Steuereinnahmen (gewöhnliche Einnahmen): 
 Pro Gemark und Rüstort, welche am Ende des jeweiligen Einnahmemonats im Besitz des Reiches sind, werden Steuern fällig. Diese sind in jedem Reich gleich, und werden mit 2 Kupferstücken pro erwachsenem Einwohner bewertet. Die Anzahl der Bewohner pro GEMARK ist natürlich geländeabhängig. Zur Vereinfachung sind der folgenden Tabelle die Einnahmen pro Geländeart oder Rüstorte zu entnehmen.
 
-3.2.2	sonstige Einnahmen
+### 3.2.2	sonstige Einnahmen
 Einnahmen aus Verkäufen:
 Hierunter fallen Einnahmen durch den Verkauf von P, S, Gefangenen, und Fernkampfwaffen aller Art, Gelände oder  sonstigem.
 Schenkungen:
@@ -150,15 +150,12 @@ Gelände, soweit sie zusammenhängend sind, gelten als in Besitz genommen, sobal
 Verkäufe und Schenkungen aller Art werden am Ende des Zuges übertragen und vom eigenen Kapital abgezogen und sofort dem Empfänger gutgeschrieben, sofern die Reiche Reichsgebietsteile besitzen, die direkt aneinandergrenzen und in denen sich je ein Rüstort befindet - oder bei Reichen ohne gemeinsame Grenzen in das Reichsgebiet des Empfängers TRANSPORTIERT wurden. (siehe 4.3) 
 Sonstige Einnahmen sind in allen Monaten möglich. Sie fließen dem Staatsschatz zu und werden wie gewöhnliche Einnahmen behandelt.
 
-3.2.3	besondere Einnahmen
+## 3.2.3	besondere Einnahmen
 Besondere Einnahmen sind Kampfeinnahmen. Diese Einnahmen werden mit der Einheit transportiert, die sie erzielt hat, oder einer anderen Einheit, der sie übergeben wurden. Diese Gelder müssen erst in einen eigenen Rüstort transportiert werden, um zur Verfügung zu stehen. Nur in diesem können sie im nächsten Monat, zu den Bedingungen wie unter Rüsten beschrieben und unabhängig von den Rüstmonaten, verrüstet werden. Oder sie werden delokalisiert, also dem Reichsschatz zugeordnet, sind dann aber wie sonstige Einnahmen zu behandeln. Diese Gelder müssen auf dem Heereszugblatt unter Besonderes bei dem transportierenden Heer so lange eingetragen werden, wie sie bei dem Heer sind und besondere Einnahmen bleiben.
 Kampfeinnahmen entstehen, wie es der Name schon sagt, bei gewonnenen Nahkämpfen. (siehe 5.5.) Durch Kampf erzielte Einnahmen sind besondere Einnahmen.
 
 
-6.1	Handel / Schenkung
+## 6.1	Handel / Schenkung
 Es können an Rüstgütern nur Fernkampfwaffen, Schiffe und Pferde gehandelt, getauscht und verschenkt werden. Im Gegensatz zu handelsfähigen Rüstgütern haben zu handelnde Geldbeträge keinen Raumpunktverbrauch.
 Für die Übergabe muss der Beschenkte in eigener Spielzugphase „Übertragung von Schenkungen und Handel“ auf dem Feld stehen, auf dem sich die Rüstgüter (oder Gold als „besondere Einnahme“) befinden. Erst dann findet die Übergabe statt. Bei der Truppe verbliebene HF des schenkenden Reiches lösen sich in diesem Moment auf. 
 Auch bei dieser Regel ist zu beachten, dass sich alle gehandelten Rüstgüter nur einmal pro Monat bewegen, also nur von einem Handelspartner bewegt werden können (Siehe dazu 3.: Das verschenkende Reich…).
-
-Diskussion zu den Regeln:
-
