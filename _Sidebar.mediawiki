@@ -44,4 +44,4 @@
 **[[Kaianlagen - Bug im alten Tool]]
 **[[Brückenbau - Bug im alten Tool]]
 **[[Küstenregel - bei gemeinsamen Gebiet]]
-**[[Kampfeinnahmen und transportieres Geld]]
+**[[Einnahmen im Überblick]]
